@@ -1,7 +1,7 @@
 {
     "info": {
-        "url_png_icon_64x64": "https://blockproducer.io/images/BP64.png",
-        "url_png_logo": "https://blockproducer.io/images/BP50.png",
+        "url_png_icon_64x64": "https://raw.githubusercontent.com/EREPool/metadata/refs/heads/main/BP64.png",
+        "url_png_logo": "https://raw.githubusercontent.com/EREPool/metadata/refs/heads/main/BP50.png",
         "location": "Vienna, Austria",
         "social": {
             "twitter_handle": "teamerepool",
